@@ -1,0 +1,16 @@
+review_id,platform,rating,review_text,user_name,date,app_version
+R001,Google Play,1,App crashes every time I try to save my work. Lost all my data twice now! This is unacceptable. Using Android 13 on Samsung Galaxy S22.,John D.,2025-01-09,2.1.3
+R002,App Store,5,Amazing app! Love the new dark mode feature. The interface is clean and intuitive. Works perfectly on my iPhone 15.,Sarah M.,2025-01-09,2.2.0
+R003,Google Play,4,Would love to see a cloud backup feature. Please add automatic sync across devices! Otherwise great app.,Mike T.,2025-01-08,2.1.3
+R004,App Store,2,"Login not working since last update. I enter my credentials and it just spins forever. Tried reinstalling but no luck. iPhone 14 Pro, iOS 17.2.",Emma W.,2025-01-08,2.2.0
+R005,Google Play,3,App is too expensive for what it offers. The premium features should be included in the basic plan. Poor value compared to competitors.,Alex K.,2025-01-07,2.1.3
+R006,App Store,1,Data sync is completely broken. My notes are not syncing between my iPad and iPhone. This defeats the whole purpose of the app!,Lisa P.,2025-01-07,2.2.0
+R007,Google Play,5,Best productivity app I have ever used! The offline mode is fantastic and the widgets are super helpful.,David R.,2025-01-06,2.1.3
+R008,App Store,4,Please add support for Apple Pencil pressure sensitivity. Would make this app perfect for note-taking on iPad!,Rachel B.,2025-01-06,2.2.0
+R009,Google Play,1,"Cannot export my data. The export button just shows an error ""Failed to generate file"". Need this fixed ASAP!",Tom H.,2025-01-05,2.1.3
+R010,App Store,2,Battery drain is insane. App uses 40% battery in just 2 hours of use. Something is wrong with background sync.,Nina S.,2025-01-05,2.2.0
+R011,Google Play,5,Excellent app with great customer support. They responded to my question within hours. Highly recommended!,Chris L.,2025-01-04,2.1.3
+R012,App Store,3,Good app but missing collaboration features. Would like to share notes with team members and have real-time editing.,James K.,2025-01-04,2.2.0
+R013,Google Play,1,CHECK OUT MY WEBSITE FOR CHEAP DEALS!!! www.spam-site.com BUY NOW!!!,SpamBot123,2025-01-03,2.1.0
+R014,App Store,4,Really good app. Only complaint is that search is slow when you have lots of notes. Please optimize search performance.,Sophie M.,2025-01-03,2.2.0
+R015,Google Play,2,Keep getting notification spam even though I turned them off in settings. Very annoying! Please fix this bug.,Mark J.,2025-01-02,2.1.3

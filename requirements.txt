@@ -1,0 +1,11 @@
+crewai
+crewai-tools
+langchain
+langchain_community
+langchain_groq
+pandas
+python-dotenv
+streamlit
+openai
+plotly
+litellm

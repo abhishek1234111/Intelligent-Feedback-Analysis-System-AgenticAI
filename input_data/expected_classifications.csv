@@ -1,0 +1,11 @@
+source_id,source_type,category,priority,technical_details,suggested_title
+R001,Review,Bug,Critical,"Android 13, Samsung Galaxy S22, data loss, crashes on save",[BUG] App crashes when saving - data loss
+R002,Review,Praise,Low,"iPhone 15, positive feedback",[PRAISE] Positive feedback on dark mode
+R003,Review,Feature Request,Medium,"Cloud backup, cross-device sync",[FEATURE] Add cloud backup and sync
+R004,Review,Bug,High,"iPhone 14 Pro, iOS 17.2, login infinite spinner",[BUG] Login not working after update
+R005,Review,Complaint,Medium,Pricing concern,[COMPLAINT] Pricing too high
+R006,Review,Bug,High,iPad and iPhone sync broken,[BUG] Data sync not working between devices
+R013,Review,Spam,Low,Promotional spam,[SPAM] Promotional content
+E001,Email,Bug,Critical,"Data loss after update, version 2.2.0, iPhone 14 Pro",[BUG] Data loss after v2.2.0 update
+E002,Email,Feature Request,Medium,PDF export functionality,[FEATURE] Add PDF export
+E003,Email,Bug,High,"App freeze with images >5MB, Samsung S23 Ultra, Android 14",[BUG] App freezes when attaching large images
